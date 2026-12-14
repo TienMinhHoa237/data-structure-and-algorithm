@@ -1,13 +1,14 @@
 \section{Idea}
 
 An integer $n$ is even if and only if there is an integer $k$ such that
-$n = 2k$. It is enough to check the remainder after dividing $n$ by $2$.
+$n = 2k$. The function \texttt{divmod(n, 2)} returns the quotient $q$ and
+remainder $r$, with $n = 2q + r$ and $r \in \{0, 1\}$. The program uses $r$.
 
 \[
 \operatorname{output}(n) =
 \begin{cases}
-\texttt{EVEN} & \text{if } n \bmod 2 = 0, \\
-\texttt{ODD} & \text{if } n \bmod 2 = 1.
+\texttt{EVEN} & \text{if } r = 0, \\
+\texttt{ODD} & \text{if } r = 1.
 \end{cases}
 \]
 
