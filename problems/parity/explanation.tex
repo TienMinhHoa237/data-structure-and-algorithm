@@ -1,0 +1,21 @@
+\section{Ý tưởng}
+
+Một số nguyên $n$ là số chẵn khi và chỉ khi tồn tại số nguyên $k$ sao cho
+$n = 2k$. Vì vậy, ta chỉ cần kiểm tra phần dư khi chia $n$ cho $2$.
+
+\[
+\operatorname{output}(n) =
+\begin{cases}
+\texttt{EVEN} & \text{nếu } n \bmod 2 = 0, \\
+\texttt{ODD} & \text{nếu } n \bmod 2 = 1.
+\end{cases}
+\]
+
+\section{Ví dụ}
+
+Với $n = -3$, ta có $-3 = 2 \cdot (-2) + 1$, nên kết quả là
+\texttt{ODD}. Với $n = 0$, phần dư bằng $0$, nên kết quả là \texttt{EVEN}.
+
+\section{Độ phức tạp}
+
+Với giới hạn của đề, thời gian và bộ nhớ phụ đều là $O(1)$.

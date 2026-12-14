@@ -1,0 +1,9 @@
+[
+  {"name": "positive-even", "input": "4\n", "output": "EVEN\n"},
+  {"name": "positive-odd", "input": "7\n", "output": "ODD\n"},
+  {"name": "zero", "input": "0\n", "output": "EVEN\n"},
+  {"name": "negative-even", "input": "-4\n", "output": "EVEN\n"},
+  {"name": "negative-odd", "input": "-3\n", "output": "ODD\n"},
+  {"name": "lower-bound", "input": "-1000000000\n", "output": "EVEN\n"},
+  {"name": "upper-bound", "input": "1000000000\n", "output": "EVEN\n"}
+]
