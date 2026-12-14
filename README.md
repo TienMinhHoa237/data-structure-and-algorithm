@@ -2,18 +2,19 @@
 
 **Tiếng Việt** | [English](README.en.md)
 
-Bài **Kiểm tra chẵn lẻ** chạy qua stdin và stdout. Ba bài LeetCode tuần 1
-dùng chữ ký hàm của LeetCode. Mỗi bài có đề quy định input/output và bộ
-`pytest` riêng. Người giải nộp `solution.py` và `explanation.tex` cùng PR.
+Bài **Kiểm tra chẵn lẻ** chạy qua stdin và stdout. Cả 114 bài LeetCode
+trong lộ trình dùng chữ ký Python của LeetCode. Mỗi bài có đề quy định
+input/output và bộ `pytest` riêng. Người giải nộp `solution.py` và
+`explanation.tex` cùng PR.
 
 | File | Nội dung |
 | --- | --- |
 | `problems/parity/problem.md` | Đề, ràng buộc và định dạng input/output |
 | `tests/parity/` | Test so sánh stdout với output trong `cases.json` |
-| `tests/0001-two-sum/`, `tests/0217-contains-duplicate/`, `tests/0242-valid-anagram/` | Ví dụ công khai, ca biên và test sinh bằng seed cố định |
+| `tests/<slug>/` | Test từng bài LeetCode, gồm ca biên và kiểm tra theo yêu cầu đầu ra |
 | `problems/parity/solution.py` | Lời giải Python mẫu |
 | `problems/parity/explanation.tex` | Ý tưởng, ví dụ và độ phức tạp bằng LaTeX |
-| `roadmap.json` | Danh sách trích từ Excel để bổ sung bài sau |
+| `roadmap.json` | Lịch học và danh sách bài trích từ Excel |
 
 ## Chạy thử
 

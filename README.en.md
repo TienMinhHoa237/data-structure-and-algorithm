@@ -2,8 +2,8 @@
 
 [Vietnamese](README.md) | **English**
 
-The **Check Parity** exercise reads stdin and writes to stdout. The three
-LeetCode problems in week 1 use LeetCode function signatures. Each problem
+The **Check Parity** exercise reads stdin and writes to stdout. All 114
+LeetCode problems in the roadmap use LeetCode Python signatures. Each problem
 defines its input and output and has its own `pytest` suite. Submit
 `solution.py` and `explanation.tex` in the same pull request.
 
@@ -11,7 +11,7 @@ defines its input and output and has its own `pytest` suite. Submit
 | --- | --- |
 | `problems/parity/problem.md` | Problem statement, constraints, and input/output format |
 | `tests/parity/` | Tests that compare stdout with the expected output in `cases.json` |
-| `tests/0001-two-sum/`, `tests/0217-contains-duplicate/`, `tests/0242-valid-anagram/` | Public examples, edge cases, and tests generated with a fixed seed |
+| `tests/<slug>/` | Suite for each LeetCode problem, with edge cases and checks for its output contract |
 | `problems/parity/solution.py` | Sample Python solution |
 | `problems/parity/explanation.tex` | Approach, examples, and complexity in LaTeX |
 | `roadmap.json` | Exercise list imported from Excel |
