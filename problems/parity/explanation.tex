@@ -1,13 +1,14 @@
 \section{Ý tưởng}
 
 Một số nguyên $n$ là số chẵn khi và chỉ khi tồn tại số nguyên $k$ sao cho
-$n = 2k$. Vì vậy, ta chỉ cần kiểm tra phần dư khi chia $n$ cho $2$.
+$n = 2k$. Hàm \texttt{divmod(n, 2)} trả về thương $q$ và phần dư $r$,
+thỏa mãn $n = 2q + r$ với $r \in \{0, 1\}$. Chương trình chỉ dùng $r$.
 
 \[
 \operatorname{output}(n) =
 \begin{cases}
-\texttt{EVEN} & \text{nếu } n \bmod 2 = 0, \\
-\texttt{ODD} & \text{nếu } n \bmod 2 = 1.
+\texttt{EVEN} & \text{nếu } r = 0, \\
+\texttt{ODD} & \text{nếu } r = 1.
 \end{cases}
 \]
 

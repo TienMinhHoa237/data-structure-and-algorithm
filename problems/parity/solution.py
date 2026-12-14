@@ -1,6 +1,7 @@
 def main():
     number = int(input())
-    print("EVEN" if number % 2 == 0 else "ODD")
+    _, remainder = divmod(number, 2)
+    print("EVEN" if remainder == 0 else "ODD")
 
 
 if __name__ == "__main__":
