@@ -1,0 +1,15 @@
+Dùng hash map 
+Thay vì phải chạy một vòng lặp thứ hai để đi tìm số còn thiếu, ta có thể "nhớ" các số đã đi qua bằng một bảng băm (Hash Map) để tra cứu ngay lập tức.
+
+Nếu số hiện tại đang là số x vậy thì số cần tìm sẽ là complement = target - x
+
+Cách làm
+1, tạo 1 hash map rỗng để lưu cặp giá trị {gia_tri_phan_tu : vi_tri_idx}
+2, duyệt qua mảng từng phần một với giá trị nums[i]
+    tình số cần tìm need = target - nums[i]
+    kiểm tra xem need có trong hash map chưa
+    nếu cố: trả về ngay cặp chỉ số [map[needed], i]
+    nếu chưa: Lưu nums[i] và vị trí i hiện tại vào hash map rồi đi tiếp
+Big O
+time: O(n)
+space: O(n)
