@@ -1,0 +1,17 @@
+Ở phần class ListNode dùng để tạo ra cấu trúc dữ liệu Danh sách liên kết (linked list) - cụ thể là định nghĩa một "mắt xích" (Node) trong chuỗi số 
+Khai báo một kiểu dữ liệu mới tên là ListNode để mỗi lần gọi đến trong code thì python dều có thể hiểu 
+
+Ý TƯỞNG CHÍNH
+Ở bài này mô phỏng lại phép cộng đặt tính theo cột dọc 
+
+CÁC BƯỚC LÀM
+-Tạo node giả ở kiểu ListNode và dùng một con trỏ (cur) đứng ở đó dể dễ dàng móc nối các node kết quả vào phía sau
+-Dùng 1 biến nhớ (carry) để lưu phần nhớ khi tổng 2 số vượt quá 9 
+-Dùng vòng lặp cộng từng chữ số 
+    + lấy giá trị tại node hiện tại của l1 và l2. Nếu 1 danh sách đã hết thì coi giá trị của nó là 0
+    + tính tổng: val = l1 + l2 + carry
+    + cập nhật số nhớ: carry = val // 10
+    + lấy chữ số hàng đơn vị để lưu kết quả: val = val%10
+    + Tạo một node mới mang giá trị val, nối vào sau cur. Rồi dịch chuyển cur, l1, l2 sang bước tiếp theo
+LƯU Ý: Điều kiện dừng vòng lặp phải chạy cả khi l1 và l2 hết nhưng carry vẫn còn
+Trả về kết quả: bỏ qua node giả ban đàu và trả về node đầu tiên thực sự chứa kết quả
